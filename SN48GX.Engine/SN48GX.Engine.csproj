@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>SN48GX.Engine</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- The Swift original traps on integer overflow, so the port does too. -->
+    <CheckForOverflowUnderflow>true</CheckForOverflowUnderflow>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- HP's version R, the last one made. Storage.BuiltInROM reads it. -->
+    <EmbeddedResource Include="HP48GX-R.rom" LogicalName="HP48GX-R.rom" />
+  </ItemGroup>
+
+</Project>
